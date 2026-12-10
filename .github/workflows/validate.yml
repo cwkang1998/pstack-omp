@@ -35,6 +35,9 @@ jobs:
       - name: Test updater
         run: npm run test:sync
 
+      - name: Check fork diff sections
+        run: npm run forkdiff:check
+
       - name: Test skill scripts
         run: npm run test:skills
 
