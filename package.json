@@ -41,6 +41,8 @@
     "test:sync": "node --test scripts/sync-upstream.test.mjs",
     "test:skills": "node --disable-warning=ExperimentalWarning --test skills/*/scripts/test/*.test.ts",
     "sync:check": "node scripts/sync-upstream.mjs --check",
-    "sync:apply": "node scripts/sync-upstream.mjs --apply"
+    "sync:apply": "node scripts/sync-upstream.mjs --apply",
+    "forkdiff": "node scripts/forkdiff.mjs",
+    "forkdiff:check": "node scripts/forkdiff.mjs --check"
   }
 }
