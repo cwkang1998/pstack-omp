@@ -21,8 +21,8 @@ scripts while replacing Cursor-only runtime assumptions with an OMP adapter.
   `.pstack/docs/`, through `skills/pstack-omp/references/local-routes.md`. The
   phrase "grill me" invokes `grill-with-docs`. The interview runs only on request.
 - `statechart-dashboard`, a fork-local companion to `statechart`. It builds one
-  offline Chrome page from statechart output folders and rebuilds it only when an
-  input changed. `poteto-mode` routes to it after a statechart run.
+  offline Chrome page from TLA+ and Lean 4 statechart output folders and rebuilds
+  it only when an input changed. `poteto-mode` routes to it after a statechart run.
 - Native OMP package metadata.
 - Daily upstream synchronization that opens a verified pull request.
 
@@ -175,7 +175,7 @@ you want one directly.
 | [`/skill:technical-writing`](./skills/technical-writing/SKILL.md) | layered doc standard (Diátaxis + Google developer style + STE + Global English) for docs, RFCs, readmes, PR descriptions, commit messages. |
 | [`/skill:pstack-omp`](./skills/pstack-omp/SKILL.md) | a workflow needs delegation or OMP lifecycle behavior. maps pstack roles to OMP task agents and pins each config line to its own agent. `poteto-mode` reads it for you. |
 | [`/skill:orchestrate-omp`](./skills/orchestrate-omp/SKILL.md) | you want parallel discovery, specialist review, or partitioned implementation across OMP subagents. |
-| [`/skill:statechart-dashboard`](./skills/statechart-dashboard/SKILL.md) | you ran `/skill:statechart` and want every chart with its rules, report, spec, and notes in one offline Chrome page. |
+| [`/skill:statechart-dashboard`](./skills/statechart-dashboard/SKILL.md) | you ran `/skill:statechart` and want every tla+ chart and lean 4 proof chart with its verdicts, report, spec, and notes in one offline Chrome page. |
 | [`/skill:domain-modeling`](./skills/domain-modeling/SKILL.md) | you're settling codebase terminology, editing a GLOSSARY.md, or recording an ADR. |
 | [`/skill:grill-with-docs`](./skills/grill-with-docs/SKILL.md) | you explicitly ask to be grilled on a plan or design. records agreed terms in the glossary and decisions in ADRs. |
 | [`/skill:wizard`](./skills/wizard/SKILL.md) | a step only a human can do, such as provisioning, credentials, CI secrets, or a third-party dashboard. generates an interactive bash walkthrough. |
