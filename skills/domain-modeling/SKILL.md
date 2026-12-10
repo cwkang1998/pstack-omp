@@ -11,7 +11,7 @@ Actively build and sharpen the project's domain model as you design. This is the
 
 The domain model lives in `.pstack/docs/`, the directory where pstack writes its plans. Write glossary and ADR files only there. If the project also has a `GLOSSARY.md` or `docs/adr/` somewhere else, read it as prior context, but don't add to it.
 
-Most repos have a single context:
+Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense:
 
 ```
 .pstack/docs/

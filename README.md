@@ -14,12 +14,10 @@ scripts while replacing Cursor-only runtime assumptions with an OMP adapter.
 - `poteto-mode` for routing work through the right playbook.
 - `pstack-omp` for translating roles, delegation, models, transcripts, questions,
   and long-running work to OMP.
-- `grill-with-docs`, `domain-modeling`, and `wizard`
-  from [mattpocock/skills](https://github.com/mattpocock/skills). This package
-  pins them to one upstream commit. The daily upstream sync does not update them.
-  `poteto-mode` routes to `domain-modeling` and `wizard`, and reads the glossary in
-  `.pstack/docs/`, through `skills/pstack-omp/references/local-routes.md`. The
-  phrase "grill me" invokes `grill-with-docs`. The interview runs only on request.
+- `domain-modeling` from [mattpocock/skills](https://github.com/mattpocock/skills).
+  This package pins it to one source commit, and the daily upstream sync does not
+  update it. `poteto-mode` reads the glossary and ADRs in `.pstack/docs/` and routes
+  to `domain-modeling` through `skills/pstack-omp/references/local-routes.md`.
 - `statechart-dashboard`, a fork-local companion to `statechart`. It builds one
   offline Chrome page from statechart output folders and rebuilds it only when an
   input changed. `poteto-mode` routes to it after a statechart run.
@@ -172,11 +170,8 @@ you want one directly.
 | [`/skill:bro`](./skills/bro/SKILL.md) | you want the last message restated in plain human language, no jargon. |
 | [`/skill:technical-writing`](./skills/technical-writing/SKILL.md) | layered doc standard (Diátaxis + Google developer style + STE + Global English) for docs, RFCs, readmes, PR descriptions, commit messages. |
 | [`/skill:pstack-omp`](./skills/pstack-omp/SKILL.md) | a workflow needs delegation or OMP lifecycle behavior. maps pstack roles to OMP task agents and pins each config line to its own agent. `poteto-mode` reads it for you. |
-| [`/skill:orchestrate-omp`](./skills/orchestrate-omp/SKILL.md) | you want parallel discovery, specialist review, or partitioned implementation across OMP subagents. |
 | [`/skill:statechart-dashboard`](./skills/statechart-dashboard/SKILL.md) | you ran `/skill:statechart` and want every chart with its rules, report, spec, and notes in one offline Chrome page. |
 | [`/skill:domain-modeling`](./skills/domain-modeling/SKILL.md) | you're settling codebase terminology, editing a GLOSSARY.md, or recording an ADR. |
-| [`/skill:grill-with-docs`](./skills/grill-with-docs/SKILL.md) | you explicitly ask to be grilled on a plan or design. records agreed terms in the glossary and decisions in ADRs. |
-| [`/skill:wizard`](./skills/wizard/SKILL.md) | a step only a human can do, such as provisioning, credentials, CI secrets, or a third-party dashboard. generates an interactive bash walkthrough. |
 | [`/skill:rust-best-practices`](./skills/rust-best-practices/SKILL.md) | you're reading or editing rust. |
 | [`/skill:setup-benny`](./skills/setup-benny/SKILL.md) | you're installing benny, or changing its slack, tracker, repository, routing, control, model, or budget settings. |
 | [`/skill:triage-issue-reports`](./skills/triage-issue-reports/SKILL.md) | benny's triage automation runs it on a slack issue report. not for direct use. |
