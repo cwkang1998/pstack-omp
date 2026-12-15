@@ -281,6 +281,23 @@ npm run sync:apply
 Resolve conflicts in OMP adaptations by hand. The updater also leaves files
 deleted upstream in place. Check upstream removals before merging a sync PR.
 
+## Fork diff
+
+[forkdiff](https://github.com/protolambda/forkdiff) compares this checkout's
+`HEAD` with the upstream pstack commit pinned in `upstream.lock.json`. The diff
+is raw, so the sync's normalization rewrites appear as changes. `fork.yaml`
+groups the files into sections and explains the adaptations.
+
+From the repository checkout, install the renderer and open the local report:
+
+```bash
+go install github.com/protolambda/forkdiff@2f86c6bc60d8d963ec23d4f959fda8cdfff82c1e
+npm run forkdiff -- --open
+```
+
+The command writes `forkdiff/index.html`. Run `npm run forkdiff:check` to find
+changed files that match neither a section nor an ignore rule in `fork.yaml`.
+
 ## Development and verification
 
 ```bash
