@@ -186,7 +186,6 @@ def:
           globs:
             - "fork.yaml"
             - "scripts/forkdiff.mjs"
-            - ".github/workflows/forkdiff.yml"
 
     - title: README
       description: |
