@@ -91,6 +91,7 @@ def:
             - "skills/ketchup/**"
             - "skills/maintain-verification-skill/**"
             - "skills/no-comments/**"
+            - "skills/no-prose/**"
             - "skills/poteto-help/**"
             - "skills/principle-build-the-lever/**"
             - "skills/principle-guard-the-context-window/**"
